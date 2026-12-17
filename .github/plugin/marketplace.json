@@ -16,7 +16,7 @@
       "version": "1.0.0",
       "author": { "name": "netdigitaltech", "url": "https://wapliss.com/" },
       "homepage": "https://wapliss.com/integrations#copilot",
-      "repository": "https://github.com/proteuscrypto/wapliss-for-copilot",
+      "repository": "https://github.com/wapliss/wapliss-for-copilot",
       "license": "MIT",
       "keywords": ["whatsapp", "mcp", "messaging"]
     }
